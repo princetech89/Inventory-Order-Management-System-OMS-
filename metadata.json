@@ -1,0 +1,5 @@
+{
+  "name": "OmniStock OMS",
+  "description": "A comprehensive Inventory and Order Management System with role-based access, real-time stock tracking, and AI-powered inventory insights.",
+  "requestFramePermissions": []
+}
